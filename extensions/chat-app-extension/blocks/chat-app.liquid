@@ -1,0 +1,40 @@
+<div
+  style="
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    padding-top: 60px;
+  "
+>
+  <form
+    id="pdfForm"
+    action="https://symbolistical-porsche-pseudoethical.ngrok-free.dev/products/report"
+    target="_blank"
+  >
+    <input type="hidden" name="_token" value="dummy_token">
+    <input type="hidden" name="shop_id" value="1">
+    <button
+      type="submit"
+      style="
+        padding: 12px 24px;
+        background-color: #008060;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+      "
+    >
+      Download Product Report
+    </button>
+  </form>
+</div>
+
+{% schema %}
+{
+  "name": "Chat App Block",
+  "target": "body",
+  "javascript": "theme-app.js"
+}
+{% endschema %}
